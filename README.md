@@ -4,7 +4,7 @@
 
 ## 要求
 
-- 一加系统计算器 **17.2.14 / 17.2.16**（包名 `com.coloros.calculator`）。
+- 一加系统计算器 **17.2.14 / 17.2.16 / 17.3.2**（包名 `com.coloros.calculator`）。
 - 模块 minSdk 为 30；需要支持 **现代 libxposed API 101–102** 的 LSPosed/兼容框架。
 - 暂仅适配上述计算器版本，其他版本可能需要更新 Hook。
 
@@ -29,6 +29,10 @@
 
 若仍显示图标，请在 LSPosed 设置里关闭 **强制显示桌面图标**。不同框架分支的选项名称可能不同；若为“允许隐藏桌面图标”，则应开启。
 
+## 版本 0.3.0
+
+适配一加计算器 **17.3.2**，更新根视图和清除输入的映射；用户已在 17.3.2 上真机验证。API 101 框架环境仍待真机验证。
+
 ## 版本 0.2.0
 
 适配一加计算器 **17.2.16**，17.2.14 继续可用：
@@ -48,7 +52,7 @@ APK 大小为 **411,295 字节（约 0.41 MB）**，比此前约 7.71 MB 的调�
 
 全部编译、打包、签名和构建检查均在 GitHub Actions 执行。源码已分别通过现代 API 101、102 的编译，并通过 release lint、APK 签名及模块元数据检查。
 
-计算器 17.2.14 与 17.2.16 两版均已真机验证通过；API 101 框架环境仍待验证。不同系统上的布局与动画表现欢迎反馈。
+计算器 17.2.14、17.2.16 与 17.3.2 均已真机验证通过；API 101 框架环境仍待验证。不同系统上的布局与动画表现欢迎反馈。
 
 ## 反馈
 
@@ -64,4 +68,4 @@ APK 大小为 **411,295 字节（约 0.41 MB）**，比此前约 7.71 MB 的调�
 
 ---
 
-Type **1+**, then press **=**, in the OnePlus calculator to restore the Never Settle Easter egg. Supported target calculator versions: **17.2.14 / 17.2.16** (`com.coloros.calculator`). Requires a framework implementing **modern libxposed API 101–102**. Enable the module for the calculator, restart the calculator, and enter the trigger. The module also offers a reversible launcher icon hiding option; its settings remain accessible from the LSPosed module page. Both API baselines compile on GitHub Actions; on-device validation of API 101 and the optimized release is pending.
+Type **1+**, then press **=**, in the OnePlus calculator to restore the Never Settle Easter egg. Supported target calculator versions: **17.2.14 / 17.2.16 / 17.3.2** (`com.coloros.calculator`). Requires a framework implementing **modern libxposed API 101–102**. Enable the module for the calculator, restart the calculator, and enter the trigger. The module also offers a reversible launcher icon hiding option; its settings remain accessible from the LSPosed module page. Both API baselines compile on GitHub Actions; calculator 17.3.2 has been verified on device; API 101 on-device validation is pending.
